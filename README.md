@@ -59,4 +59,4 @@ In this section, I record my daily milestones. Click on each day to expand and s
 * **Version Control:** Git & GitHub
 
 ---
-💡 *This logbook is updated daily as part of my commitment to the challenge.*
+💡 *This logbook is updated periodically as part of my commitment to the challenge.*
