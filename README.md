@@ -28,11 +28,15 @@ In this section, I record my daily milestones. Click on each day to expand and s
 ### Week 1
 
 <details>
-<summary><b>Day 1: Topic or Main Concept Title</b></summary>
+<summary><b>Day 1: Band Name Generator</b></summary>
 
-* **What I learned today:** Brief description of the key concepts (e.g., variables, string manipulation, input/output functions).
+* **What I learned today:** Brief description of the key concepts (variables, string manipulation, input/output functions,print(),\n).
 * **Project / Code of the day:** [Link to Day 1 folder/file](./Path_To_Your_Folder/day_1)
-* **Personal Notes:** What did I struggle with the most? How did I solve it?
+* **Personal Notes:** *display text by using print() function
+*Text in python is called string and is enclosed in quotes."..." 
+*\n its like hiting enter on text editor.
+*input("...")it prints already, wait for input and then grab the info.
+*adding text to another text or a variable or a space is called concatenation. Using plus sign "your band name could be: " + city + " " + pet
 </details>
 
 <details>
