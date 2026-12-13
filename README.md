@@ -31,7 +31,7 @@ In this section, I record my milestones. Click on each day to expand and see wha
 <summary><b>Day 1: Band Name Generator</b></summary>
 
 * **What I learned today:** Brief description of the key concepts (variables, string manipulation, input/output functions,print(),\n).
-* **Project / Code of the day:** [Link to Day 1 folder/file](./https://github.com/RicardoNaranjo/100_Days_Of_Code/blob/main/Day01/main.py)
+* **Project / Code of the day:** [Day01/main.py](./Day01/main.py)
 * **Personal Notes:** *display text by using print() function
 *Text in python is called string and is enclosed in quotes."..." 
 *\n its like hiting enter on text editor.
