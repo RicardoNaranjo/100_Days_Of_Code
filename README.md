@@ -1,9 +1,9 @@
 # 100 Days of Code - My Learning Logbook 🚀
 
-Welcome to my #100DaysOfCode challenge repository! This space serves as my daily logbook where I document my progress, the challenges I overcome, and the code I build during the Udemy course.
+Welcome to my #100DaysOfCode challenge repository! This space serves as logbook where I document my progress, the challenges I overcome, and the code I build during the Udemy course.
 
 ## 🎯 Challenge Goals
-* Write code every single day for the next 100 days.
+* Write 100  diferent codes during 100 days.
 * Master Python fundamentals and transition toward building complex applications.
 * Learn to document my logic and solve problems structurally.
 * Build a solid portfolio of real-world projects.
@@ -21,9 +21,9 @@ Welcome to my #100DaysOfCode challenge repository! This space serves as my daily
 
 ---
 
-## 📓 Daily Logbook
+## 📓 Logbook
 
-In this section, I record my daily milestones. Click on each day to expand and see what I learned!
+In this section, I record my milestones. Click on each day to expand and see what I learned!
 
 ### Week 1
 
@@ -31,7 +31,7 @@ In this section, I record my daily milestones. Click on each day to expand and s
 <summary><b>Day 1: Band Name Generator</b></summary>
 
 * **What I learned today:** Brief description of the key concepts (variables, string manipulation, input/output functions,print(),\n).
-* **Project / Code of the day:** [Link to Day 1 folder/file](./Path_To_Your_Folder/day_1)
+* **Project / Code of the day:** [Link to Day 1 folder/file](./https://github.com/RicardoNaranjo/100_Days_Of_Code/blob/main/Day01/main.py)
 * **Personal Notes:** *display text by using print() function
 *Text in python is called string and is enclosed in quotes."..." 
 *\n its like hiting enter on text editor.
