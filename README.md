@@ -43,7 +43,7 @@ In this section, I record my milestones. Click on each day to expand and see wha
 <summary><b>Day 2: Topic Title</b></summary>
 
 * **What I learned today:** (e.g., Data types, mathematical operators, and type conversion).
-* **Project / Code of the day:** [Link to Code](./Path_To_Your_Folder/day_2)
+* **Project / Code of the day:** [Day01/main.py](./Day02/main.py)
 * **Personal Notes:** Handling interactive data types was key today.
 </details>
 
@@ -51,7 +51,7 @@ In this section, I record my milestones. Click on each day to expand and see wha
 <summary><b>Day 3: Topic Title</b></summary>
 
 * **What I learned today:** (e.g., Flow control with `if / else` and logical operators).
-* **Project / Code of the day:** [Link to Code](./Path_To_Your_Folder/day_3)
+* **Project / Code of the day:** [Day01/main.py](./Day03/main.py)
 * **Personal Notes:** Practiced conditional logic by building a text-based decision game.
 </details>
 
